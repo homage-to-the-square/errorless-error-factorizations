@@ -1,6 +1,6 @@
 # Code for Reproducibility
 
-This repository contains all the code used to generate the figures in *...*.
+This repository contains all the code used to generate the figures in the paper: *Errorless Error Factorization for Estimating Equations With Data of Arbitrary Quality*.
 
 ## Util Files
 - `binary_links.py` contains a class that implements the derivatives of the inverse link (quantile) functions as well as the that of the observed Fisher Information.
